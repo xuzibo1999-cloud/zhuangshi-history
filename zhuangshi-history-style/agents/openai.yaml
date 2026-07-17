@@ -1,0 +1,6 @@
+interface:
+  display_name: "装饰史论文风"
+  short_description: "将设计史论文改写为克制、史料驱动的《装饰》文风"
+  default_prompt: "Use $zhuangshi-history-style to rewrite design-history prose in a restrained Decoration journal style."
+policy:
+  allow_implicit_invocation: true
